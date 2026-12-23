@@ -7,9 +7,32 @@ wise . . make it the best damn demo ever . . and have it done in like .. 8 hours
 the computer . . and I think you have mostly controll of the tanmatsu", "homm2 might be doign things" (another
 session may use the badge: claim it, short, and release it).
 
-So the one-scene film of 60 s became a demo of 152 s. No commits were asked for: nothing is committed.
+So the one-scene film of 60 s became a demo of 152 s. No commits were asked for in the night. The human
+asked for the commit at about 13:15 ("commit all the things plz"), saw the film on the badge at 13:19
+("also let's see it") and then asked for the release ("release time .. push to public repo and make PR at
+app repo after test of CI build").
 
-## The state (2026-12-23, 08:35)
+## The release (2026-12-23, 14:00)
+
+- Version 1.0.0: the tag `v1.0.0` (commit 54f4a7d) at https://github.com/annejan/tanmatsu-first-light.
+  GitHub Actions ran the REUSE check and the release build (`RELEASE=1`) and attached
+  `firstlight-tanmatsu.bin` to the release: 667008 bytes, sha256 50f9312f94faeb03.
+- That binary on the badge, 13:43, `0 152 0 shot`: the end card's picture, read back from the card, says
+  30.0 pictures a second, 0 of 4557 late, the slowest second had 30.0. The app removed `autorun.txt` and
+  left for the launcher by itself. A release build has no log, so the card's picture is the proof.
+- Pull request 348 at Nicolai-Electronics/app-repository, "Add First Light 1.0.0", with that binary:
+  `verify_metadata` and `license/cla` pass. Not merged yet.
+- For the release: `.github/workflows/build.yml`, `REUSE.toml`, `LICENSES/` (moved from
+  `port-kit/LICENSES`), `tools/mklicense.sh` (writes `metadata/LICENSE`: MIT and BSD-2-Clause, the two
+  licences in the binary), the category `demo` as the other demos in the store.
+- The badge: another session had removed First Light from AppFS for room, and the release binary did not
+  fit (11 pages needed, 6 free). The human chose that Master of Orion's AppFS copy goes (its copy in
+  `/sd/apps` stays; that session was told). The badge now holds the v1.0.0 binary in AppFS and the
+  whole package in `/sd/apps/com.annejan.firstlight`. AppFS: 12 pages free.
+- The tag came before the badge test, against the skill's order, to test the published binary itself in
+  one turn with the badge. The local release build of the same code had only run before the 07:30 fixes.
+
+## The state before the release (2026-12-23, 08:35)
 
 All six parts are at their last version (land v10, sky v7, space v3c, music v6, things v8, platform of
 05:02) and their agents have stopped. The badge holds this tree's build (ELF 266fc3957, a debug build:

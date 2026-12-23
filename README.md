@@ -34,6 +34,15 @@ synthesizer.
 | 128 | the day, from high up; the names |
 | 152 | the end; after it one can fly over the land oneself |
 
+## Install
+
+Version 1.0.0 is `firstlight-tanmatsu.bin` on the
+[releases page](https://github.com/annejan/tanmatsu-first-light/releases): the build that GitHub
+Actions made from the tag `v1.0.0`. Put it on the badge with
+`badgelink.sh appfs upload com.annejan.firstlight "First Light" 1 firstlight-tanmatsu.bin`. The entry
+for the badge's app store is
+[pull request 348](https://github.com/Nicolai-Electronics/app-repository/pull/348).
+
 ## Build and run
 
 - `make install DEVICE=tanmatsu`, then `make run DEVICE=tanmatsu`: build it (ESP-IDF v6.0.2) and put
@@ -81,7 +90,8 @@ shows them. A run of the whole film (2026-12-23, a debug build, volume 0):
 | Music | rendered ahead into PSRAM while the film plays; 0 times no sound was ready |
 | Played again (F1) | the same: none late, no second more than 0.6 ms slower or faster |
 | Internal RAM free | 101 KB |
-| The app | 787 KB, no other files; 651 KB as a release build, which ran the film with none late too |
+| The app | 787 KB, no other files; 651 KB as a release build |
+| Release 1.0.0, the binary from GitHub Actions | the whole film at 30.0 pictures a second, none of 4557 late |
 
 The badge's own pictures (`shot` in `autorun.txt` writes the panel's buffer to the card) are the PC's.
 The log also has a line for every search at the start (`ways`): where each shot begins, a number over
