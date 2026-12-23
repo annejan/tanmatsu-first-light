@@ -39,9 +39,9 @@ synthesizer.
 Version 1.0.0 is `firstlight-tanmatsu.bin` on the
 [releases page](https://github.com/annejan/tanmatsu-first-light/releases): the build that GitHub
 Actions made from the tag `v1.0.0`. Put it on the badge with
-`badgelink.sh appfs upload com.annejan.firstlight "First Light" 1 firstlight-tanmatsu.bin`. The entry
-for the badge's app store is
-[pull request 348](https://github.com/Nicolai-Electronics/app-repository/pull/348).
+`badgelink.sh appfs upload com.annejan.firstlight "First Light" 1 firstlight-tanmatsu.bin`. It is also
+in the badge's app store
+([pull request 348](https://github.com/Nicolai-Electronics/app-repository/pull/348), merged).
 
 ## Build and run
 

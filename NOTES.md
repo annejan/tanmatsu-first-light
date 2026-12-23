@@ -21,7 +21,7 @@ app repo after test of CI build").
   30.0 pictures a second, 0 of 4557 late, the slowest second had 30.0. The app removed `autorun.txt` and
   left for the launcher by itself. A release build has no log, so the card's picture is the proof.
 - Pull request 348 at Nicolai-Electronics/app-repository, "Add First Light 1.0.0", with that binary:
-  `verify_metadata` and `license/cla` pass. Not merged yet.
+  `verify_metadata` and `license/cla` passed, and it was merged at 13:48, three minutes after it opened.
 - For the release: `.github/workflows/build.yml`, `REUSE.toml`, `LICENSES/` (moved from
   `port-kit/LICENSES`), `tools/mklicense.sh` (writes `metadata/LICENSE`: MIT and BSD-2-Clause, the two
   licences in the binary), the category `demo` as the other demos in the store.
