@@ -3,8 +3,7 @@
   "description": "A demoscene demo. Two and a half minutes from space down to a land at sunrise with its own music. No GPU and no data files - every pixel and every sample is worked out on the badge by code alone. F1 plays it again and F lets you fly over the land.",
   "repository_url": "https://github.com/annejan/tanmatsu-first-light",
   "categories": [
-    "graphics",
-    "multimedia"
+    "demo"
   ],
   "version": "1.0.0",
   "icon": {
