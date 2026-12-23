@@ -1,4 +1,5 @@
 #!/bin/sh
+# SPDX-FileCopyrightText: 2026 Anne Jan Brouwer
 # SPDX-License-Identifier: CC0-1.0
 # The map from above with the shots' ways: tools/map.sh OUT.png
 set -e

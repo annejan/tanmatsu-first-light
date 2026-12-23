@@ -1,4 +1,5 @@
 #!/bin/sh
+# SPDX-FileCopyrightText: 2026 Anne Jan Brouwer
 # SPDX-License-Identifier: CC0-1.0
 # The README's pictures, made on the PC as the panel shows them (800x480, with the words):
 # tools/stills.sh [DIR]   (default docs). Needs desktop/light (make -C desktop) and ffmpeg.

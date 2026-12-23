@@ -1,0 +1,55 @@
+version = 1
+
+# First Light. The source files carry their own SPDX headers; this file
+# covers the rest. When more than one entry matches a file, the last one
+# counts.
+
+# The notes, the metadata, the stills (pictures that the demo made) and the
+# icons (drawn by tools/icon.py).
+[[annotations]]
+path = [
+    "README.md",
+    "NOTES.md",
+    "docs/**",
+    "metadata/**",
+    "REUSE.toml",
+    ".github/**",
+]
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 Anne Jan Brouwer"
+SPDX-License-Identifier = "MIT"
+
+# The build's configuration, from the Tanmatsu template.
+[[annotations]]
+path = [
+    ".gitignore",
+    "sdkconfigs/**",
+    "partition_tables/**",
+    "dependencies.lock",
+]
+precedence = "override"
+SPDX-FileCopyrightText = ["2024 Nicolai Electronics", "2026 Anne Jan Brouwer"]
+SPDX-License-Identifier = "CC0-1.0"
+
+# The licence of the demo's own code.
+[[annotations]]
+path = "LICENSE"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Anne Jan Brouwer"
+SPDX-License-Identifier = "MIT"
+
+# The licence file that goes with the binary: every licence in it
+# (tools/mklicense.sh writes it).
+[[annotations]]
+path = "metadata/LICENSE"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Anne Jan Brouwer"
+SPDX-License-Identifier = "MIT AND BSD-2-Clause"
+
+# port-kit is a copy of https://github.com/annejan/tanmatsu-port-kit. Its
+# source files carry their own headers; its licence texts are in LICENSES/.
+[[annotations]]
+path = "port-kit/README.md"
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 Anne Jan Brouwer"
+SPDX-License-Identifier = "MIT"

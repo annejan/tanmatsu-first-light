@@ -1,4 +1,5 @@
 #!/bin/sh
+# SPDX-FileCopyrightText: 2026 Anne Jan Brouwer
 # SPDX-License-Identifier: CC0-1.0
 # The whole film as a video, made on the PC: tools/video.sh OUT.mp4 [FPS] [FROM TO]
 # 800x480 as the panel shows it (the picture scaled, the words over it), with the music. 30 pictures a

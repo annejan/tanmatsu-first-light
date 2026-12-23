@@ -1,4 +1,5 @@
 #!/bin/sh
+# SPDX-FileCopyrightText: 2026 Anne Jan Brouwer
 # SPDX-License-Identifier: CC0-1.0
 # A sheet of pictures from the film, made on the PC: tools/sheet.sh FROM TO COUNT OUT.png [COLUMNS]
 # (seconds; COUNT pictures evenly between them). Needs desktop/light (make -C desktop) and ffmpeg.

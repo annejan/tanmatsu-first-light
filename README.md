@@ -121,4 +121,14 @@ work from Fold and Shatter, the words on the panel's own size from Nurd and New.
 
 `NOTES.md` has the state of the work, what was measured on the badge and what was decided.
 
-The code is MIT, the build files CC0-1.0; `port-kit/` has its own licences.
+## Licence
+
+| Part | Licence |
+|---|---|
+| The demo: `src/`, `main/`, `desktop/`, the stills in `docs/`, the icons | MIT |
+| The build files and the tools | CC0-1.0 |
+| `port-kit/`, a copy of [tanmatsu-port-kit](https://github.com/annejan/tanmatsu-port-kit) | MIT, BSD-2-Clause, or Unlicense OR CC0-1.0, as each file's header says |
+
+The app as it is built holds MIT and BSD-2-Clause code; `metadata/LICENSE` has both texts and goes
+with the binary (`tools/mklicense.sh` writes it). `reuse lint` checks that every file names its
+licence.
